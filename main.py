@@ -1,4 +1,4 @@
-import customtkinter as ctk
+import flet as ft
 import smtplib
 import random
 import threading
