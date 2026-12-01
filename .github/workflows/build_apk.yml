@@ -32,7 +32,7 @@ jobs:
       - name: Build Android APK with Flet
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
-          flet build apk --project chat_jhc --product "Chat JHC" --icon icon.png --yes
+          flet build apk --project chat_jhc --product "Chat JHC" --yes --verbose
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
