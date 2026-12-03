@@ -12,6 +12,12 @@ import urllib.request
 from tkinter import filedialog
 from email.message import EmailMessage
 from supabase import create_client, Client
+
+# ================= CONFIGURATION =================
+SUPABASE_URL = "https://rbrffwvwkyhfijplfkez.supabase.co"
+SUPABASE_KEY = "sb_publishable_4EBghX9Dzj7XssRibimVQg_CvEguXik"
+# =================================================
+
 from PIL import Image, ImageDraw
 import sounddevice as sd
 import numpy as np
