@@ -33,10 +33,11 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install flet==0.25.2 requests
+          pip install -r requirements.txt
 
-      - name: Build Android APK with Flet
+      - name: Accept Android Licenses & Build APK
         run: |
+          yes | flutter doctor --android-licenses || true
           flet build apk --project chat_jhc --product "Chat JHC"
 
       - name: Upload APK Artifact
