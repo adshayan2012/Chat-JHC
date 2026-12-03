@@ -18,21 +18,18 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Set up Java (JDK 17)
-        uses: actions/setup-java@v5
-        with:
-          distribution: 'temurin'
-          java-version: '17'
-
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install flet requests
 
       - name: Build Android APK with Flet
+        env:
+          JAVA_HOME: ""
+          ANDROID_HOME: ""
+          ANDROID_SDK_ROOT: ""
         run: |
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
-          flet build apk --project chat_jhc --product "Chat JHC" --yes --verbose
+          flet build apk --project chat_jhc --product "Chat JHC" --yes
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
