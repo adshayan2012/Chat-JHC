@@ -27,7 +27,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install flet supabase
+          pip install flet requests
 
       - name: Build Android APK with Flet
         run: |
@@ -39,4 +39,3 @@ jobs:
         with:
           name: Chat-JHC-APK
           path: build/**/*.apk
-
