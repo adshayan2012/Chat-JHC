@@ -6,8 +6,8 @@ import json
 import urllib.parse
 
 # ================= CONFIGURATION =================
-SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL"
-SUPABASE_KEY = "YOUR_SUPABASE_ANON_KEY"
+SUPABASE_URL = "https://rbrffwvwkyhfijplfkez.supabase.co"
+SUPABASE_KEY = "sb_publishable_4EBghX9Dzj7XssRibimVQg_CvEguXik"
 # =================================================
 
 ASH_BG = "#2B2D31"
